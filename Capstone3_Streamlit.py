@@ -8,7 +8,6 @@ import streamlit as st
 
 st.set_page_config(
     page_title="California Housing Predictor",
-    page_icon="🏠",
     layout="wide"
 )
 
@@ -95,7 +94,7 @@ def create_features(data):
     return data.drop(columns=temporary_distance_columns)
 
 
-st.title("🏠 California Housing Price Predictor")
+st.title("California Housing Price Predictor")
 
 st.write(
     """
@@ -105,12 +104,6 @@ st.write(
     house value.
     """
 )
-
-st.info(
-    "This is a district-level machine-learning estimate, "
-    "not an individual property appraisal."
-)
-
 
 with st.sidebar:
     st.header("Model Information")
@@ -319,8 +312,5 @@ with st.expander("Model limitation"):
         not individual properties. The target also contains a maximum value
         around **$500,001**, which limits information about the most
         expensive districts.
-
-        This app is an educational district-level housing-value predictor,
-        not a professional real-estate appraisal system.
         """
     )
